@@ -38,6 +38,6 @@ return new class extends Migration
     public function down(): void
     {
         Schema::dropIfExists('posts');
-        Schema::dropIfExists('DROP TYPE post_status');
+        DB::statement('DROP TYPE post_status');
     }
 };
